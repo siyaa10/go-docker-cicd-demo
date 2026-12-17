@@ -23,7 +23,7 @@ func TestHealthEndpoint(t *testing.T) {
 		t.Fatalf("Invalid JSON response: %v", err)
 	}
 
-	if response.Status != "DOWN" {
+	if response.Status != "UP" {
 		t.Errorf("Expected UP, got %s", response.Status)
 	}
 }
