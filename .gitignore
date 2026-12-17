@@ -1,0 +1,14 @@
+# Go build files
+app
+*.exe
+*.out
+
+# Environment files
+.env
+
+# IDE files
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

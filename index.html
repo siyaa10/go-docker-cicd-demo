@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Go CI/CD Dashboard</title>
+    <style>
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f3f6fb;
+            color: #172033;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px 8%;
+        }
+
+        header h1 { margin: 0 0 8px; }
+        header p { margin: 0; color: #cbd5e1; }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            margin-bottom: 22px;
+            box-shadow: 0 4px 15px #17255412;
+        }
+
+        .status {
+            display: inline-block;
+            background: #dcfce7;
+            color: #166534;
+            padding: 7px 14px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .stat strong {
+            display: block;
+            font-size: 28px;
+            margin-top: 12px;
+            color: #1d4ed8;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            padding: 14px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        th { color: #64748b; }
+
+        code {
+            background: #eff6ff;
+            padding: 5px 8px;
+            border-radius: 5px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Go Docker CI/CD Dashboard</h1>
+        <p>Application monitoring and API demonstration</p>
+    </header>
+
+    <main>
+        
+<section class="card">
+    <h2>CI/CD Pipeline Overview</h2>
+    <p>Every code push triggers an automated workflow through GitHub Actions.</p>
+
+    <div class="stats">
+        <div class="stat">
+            <span>01 · Source Control</span>
+            <strong>GitHub</strong>
+            <p>Code changes are pushed to the repository.</p>
+        </div>
+
+        <div class="stat">
+            <span>02 · Automated Testing</span>
+            <strong>Go Tests</strong>
+            <p>Automated tests verify application functionality.</p>
+        </div>
+
+        <div class="stat">
+            <span>03 · Container Build</span>
+            <strong>Docker</strong>
+            <p>Docker image builds after successful tests.</p>
+        </div>
+    </div>
+
+    <p><strong>Build condition:</strong> Docker image creation proceeds only when the test job succeeds.</p>
+</section>
+
+<section class="card">
+    <h2>Technology Stack</h2>
+    <p>Go · REST API · Docker · GitHub Actions · Automated Testing</p>
+</section>
+
+
+        <section class="stats">
+            <div class="card stat">
+                <span>Application Status</span>
+                <strong>UP</strong>
+            </div>
+            <div class="card stat">
+                <span>API Endpoints</span>
+                <strong>3</strong>
+            </div>
+            <div class="card stat">
+                <span>Deployment</span>
+                <strong>Docker</strong>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Available API Endpoints</h2>
+            <table>
+                <tr><th>Method</th><th>Endpoint</th><th>Description</th></tr>
+                <tr><td>GET</td><td><code>/</code></td><td>Application dashboard</td></tr>
+                <tr><td>GET</td><td><code>/health</code></td><td>Health check</td></tr>
+                <tr><td>GET</td><td><code>/api/status</code></td><td>Application status</td></tr>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>Technology Stack</h2>
+            <p>Go · REST API · Docker · GitHub Actions · Automated Testing</p>
+        </section>
+    </main>
+
+    <footer>Go Docker CI/CD Pipeline Demo | Training Project</footer>
+</body>
+</html>
